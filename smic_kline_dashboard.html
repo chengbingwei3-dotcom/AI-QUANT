@@ -131,7 +131,7 @@
         series: [{
             name: 'K线',
             type: 'candlestick',
-            data: ohlcRaw.map(function(d, i) { return [d[0], d[3], d[2], d[1], dates[i], i]; }),
+            data: ohlcRaw.map(function(d, i) { return [d[0], d[1], d[2], d[3], dates[i], i]; }),
             itemStyle: { color: '#cf1322', color0: '#389e0d', borderColor: '#cf1322', borderColor0: '#389e0d' }
         }]
     });
