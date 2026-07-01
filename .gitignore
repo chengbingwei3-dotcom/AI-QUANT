@@ -1,0 +1,5 @@
+.codebuddy/
+.workbuddy/
+__pycache__/
+*.pyc
+generate_chart.py
