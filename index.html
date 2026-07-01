@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI-QUANT 量化分析</title>
+<style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+        font-family: -apple-system, BlinkMacSystemFont, "Microsoft YaHei", sans-serif;
+        background: linear-gradient(135deg, #0f0c29 0%, #1a1a2e 40%, #16213e 100%);
+        color: #e0e0e0;
+        min-height: 100vh;
+    }
+    .hero {
+        text-align: center;
+        padding: 80px 20px 40px;
+    }
+    .hero h1 {
+        font-size: 42px;
+        font-weight: 700;
+        background: linear-gradient(90deg, #00d2ff, #3a7bd5);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+        margin-bottom: 12px;
+    }
+    .hero .subtitle {
+        font-size: 16px;
+        color: #8892b0;
+        letter-spacing: 4px;
+    }
+    .projects {
+        max-width: 900px;
+        margin: 0 auto;
+        padding: 0 20px 60px;
+    }
+    .project-card {
+        background: rgba(255,255,255,0.04);
+        border: 1px solid rgba(255,255,255,0.08);
+        border-radius: 12px;
+        padding: 28px 32px;
+        margin-bottom: 20px;
+        transition: all 0.3s ease;
+        cursor: pointer;
+    }
+    .project-card:hover {
+        background: rgba(255,255,255,0.08);
+        border-color: rgba(255,255,255,0.15);
+        transform: translateY(-2px);
+        box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+    }
+    .project-card .tag {
+        display: inline-block;
+        background: rgba(207,19,34,0.2);
+        color: #ff6b6b;
+        font-size: 11px;
+        padding: 3px 10px;
+        border-radius: 4px;
+        margin-bottom: 12px;
+        letter-spacing: 1px;
+    }
+    .project-card h3 {
+        font-size: 20px;
+        color: #fff;
+        margin-bottom: 8px;
+    }
+    .project-card p {
+        font-size: 14px;
+        color: #8892b0;
+        line-height: 1.6;
+        margin-bottom: 16px;
+    }
+    .project-card .meta {
+        display: flex;
+        gap: 16px;
+        flex-wrap: wrap;
+    }
+    .project-card .meta span {
+        font-size: 12px;
+        color: #5a6988;
+        background: rgba(255,255,255,0.04);
+        padding: 4px 10px;
+        border-radius: 4px;
+    }
+    .project-card .link-btn {
+        display: inline-block;
+        margin-top: 16px;
+        padding: 8px 20px;
+        background: linear-gradient(90deg, #00d2ff, #3a7bd5);
+        color: #fff;
+        text-decoration: none;
+        border-radius: 6px;
+        font-size: 14px;
+        font-weight: 500;
+        transition: opacity 0.2s;
+    }
+    .project-card .link-btn:hover {
+        opacity: 0.85;
+    }
+    .footer {
+        text-align: center;
+        padding: 40px;
+        font-size: 12px;
+        color: #5a6988;
+    }
+    .footer a {
+        color: #3a7bd5;
+        text-decoration: none;
+    }
+</style>
+</head>
+<body>
+
+<div class="hero">
+    <h1>AI-QUANT</h1>
+    <p class="subtitle">人工智能 × 量化分析</p>
+</div>
+
+<div class="projects">
+    <a href="smic_kline_dashboard.html" style="text-decoration:none; color:inherit;">
+        <div class="project-card">
+            <div class="tag">K 线面板</div>
+            <h3>中芯国际（688981）K 线图</h3>
+            <p>中芯国际近一年（2025.06 ~ 2026.07）日 K 线数据，包含蜡烛图与成交量联动图表。支持缩放拖拽，红涨绿跌配色。</p>
+            <div class="meta">
+                <span>📊 250 交易日</span>
+                <span>📈 区间涨跌 +87.77%</span>
+                <span>🔢 最高 166.88</span>
+                <span>🔻 最低 80.90</span>
+            </div>
+            <span class="link-btn">打开面板 →</span>
+        </div>
+    </a>
+</div>
+
+<div class="footer">
+    Powered by <a href="https://github.com/chengbingwei3-dotcom/AI-QUANT">GitHub</a> &nbsp;|&nbsp; 数据来源: 通达信 &nbsp;|&nbsp; 图表: ECharts
+</div>
+
+</body>
+</html>
